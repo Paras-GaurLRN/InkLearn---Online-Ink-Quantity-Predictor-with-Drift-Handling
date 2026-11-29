@@ -1,8 +1,13 @@
-# InkLearn - Online Ink Quantity Predictor with Drift Handling
-This is both for a small ML Project for my class and for my personal Practice with the River library.
+This is both a small ML project for my class and an opportunity
+to practise working with the River library.
 
-It uses Python/River for the Model & Drift Detection, PHP for Server Side Programming.
+It uses Python/River for the model and drift detection,
+and PHP for server-side programming.
 
-![Level 1 DFD](images/Level 1 DFD.jpg)
+## System Architecture
 
-![Model Lifecycle](images/Model Lifecycle.jpg)
+![Level 1 DFD](images/Level%201%20DFD.jpg)
+
+## Model Lifecycle
+
+![Model Lifecycle](images/Model%20Lifecycle.jpg)
