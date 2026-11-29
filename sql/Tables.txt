@@ -1,0 +1,26 @@
+SQL> create table record (
+  2  data_date DATE PRIMARY KEY,
+  3  price float CHECK (price > 0),
+  4  sold int CHECK (sold >= 0),
+  5  left int CHECK (left >= 0),
+  6  profit float,
+  7  special_occasion NUMBER(1) DEFAULT 0,
+  8  produce int CHECK (produce > 0)
+  9  );
+
+SQL> create table temp as (select * from record where 1=0);
+
+SQL> create table added as (select * from record where 1=0);
+
+SQL> commit;
+
+SQL> describe record;
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ DATA_DATE                                 NOT NULL DATE
+ PRICE                                              FLOAT(126)
+ SOLD                                               NUMBER(38)
+ LEFT                                               NUMBER(38)
+ PROFIT                                             FLOAT(126)
+ SPECIAL_OCCASION                                   NUMBER(1)
+ PRODUCE                                            NUMBER(38)

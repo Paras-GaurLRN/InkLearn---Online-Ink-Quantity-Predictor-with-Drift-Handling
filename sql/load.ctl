@@ -1,0 +1,14 @@
+LOAD DATA
+INFILE 'D:\Z_Cool_Projects\XAMPP\htdocs\INKLearn\sql\inklearn.csv'
+INTO TABLE record
+APPEND
+FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"' TRAILING NULLCOLS
+(
+    data_date DATE "DD-MM-YYYY",
+    price DECIMAL EXTERNAL,
+    sold INTEGER EXTERNAL,
+    left INTEGER EXTERNAL,
+    profit DECIMAL EXTERNAL,
+    special_occasion INTEGER EXTERNAL,
+    produce INTEGER EXTERNAL
+)

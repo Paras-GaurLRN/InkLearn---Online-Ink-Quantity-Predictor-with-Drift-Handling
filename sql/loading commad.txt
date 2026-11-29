@@ -1,0 +1,1 @@
+sqlldr userid=inkolearn control='D:\Z_Cool_Projects\XAMPP\htdocs\INKLearn\sql\load.ctl' log='D:\Z_Cool_Projects\XAMPP\htdocs\INKLearn\sql\log.log' bad='D:\Z_Cool_Projects\XAMPP\htdocs\INKLearn\sql\bad.bad' skip=1 direct=true
